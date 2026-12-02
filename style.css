@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Gotham", sans-serif; /* Change this before you go live with this */
+  background-color: hsl(0, 0%, 95%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.weatherForm {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.cityInput {
+  padding: 10px;
+  font-size: 2rem;
+  font-weight: 400;
+  border: 2px solid hsla(0, 0%, 20%, 0.3);
+  border-radius: 10px;
+  margin: 10px;
+  width: clamp(250px, 90%, 500px);
+}
+
+button[type="submit"] {
+  padding: 10px 20px;
+  font-weight: 500;
+  font-size: 2rem;
+  background-color: rgb(156, 170, 189);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  width: clamp(250px, 90%, 500px);
+  cursor: pointer;
+
+  &:hover {
+    background-color: rgb(135, 145, 160);
+  }
+}
+
+.card {
+  background: linear-gradient(180deg, rgb(234, 234, 245), rgb(187, 187, 190));
+  padding: 20px;
+  border-radius: 10px;
+  width: clamp(175px, 90%, 300px);
+  box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+p {
+  font-size: 1.5rem;
+  margin-block: 5px;
+}
+.cityDisplay,
+.tempDisplay {
+  font-size: 3.5rem;
+  margin-bottom: 25px;
+}
+.humidityDisplay {
+  margin-bottom: 25px;
+}
+.descDisplay {
+  font-size: 1.3rem;
+  font-weight: 300;
+}
+.errorDisplay {
+  font-size: 1.3rem;
+  color: rgba(0, 0, 0, 0.75);
+}
